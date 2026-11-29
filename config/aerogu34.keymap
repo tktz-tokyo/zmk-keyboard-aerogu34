@@ -228,6 +228,26 @@
             layers = <0 NAGINATA_LAYER>;
         };
 
+        // Test: O + P hold enters Scroll from Base.
+        // Keep this separate from Naginata to avoid toggling Naginata on in Base.
+        op_scroll_base {
+            timeout-ms = <50>;
+            slow-release;
+            bindings = <&mo SCROLL_LAYER>;
+            key-positions = <8 9>; // O + P
+            layers = <0>;
+        };
+
+        // Naginata (layer 4) sits above Scroll (layer 3).
+        // Temporarily suspend Naginata while O + P is held.
+        op_scroll_naginata {
+            timeout-ms = <50>;
+            slow-release;
+            bindings = <&base_mo SCROLL_LAYER>;
+            key-positions = <8 9>; // O + P
+            layers = <NAGINATA_LAYER>;
+        };
+
         // Hold . + / to enter Settings; release either key to return.
         // This replaces Q+P and avoids holding Settings' Q/P selection keys.
         settings {

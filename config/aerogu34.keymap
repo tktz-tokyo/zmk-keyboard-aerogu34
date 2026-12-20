@@ -185,10 +185,60 @@
         // Tap keeps Naginata's Space behavior; hold temporarily enters a
         // lower utility layer through base_mo.
         ng_lt: naginata_layer_tap {
+            display-name = "Naginata LT 400ms";
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "hold-preferred";
             tapping-term-ms = <400>;
+            quick-tap-ms = <0>;
+            // Q, T, Y enter Num immediately; other first keys resolve to ng SPACE.
+            hold-trigger-key-positions = <0 4 5>;
+            bindings = <&base_mo>, <&ng>;
+        };
+
+        // Additional Studio-selectable presets; keep the original node and default binding.
+        ng_lt_200: naginata_layer_tap_200 {
+            display-name = "Naginata LT 200ms";
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "hold-preferred";
+            tapping-term-ms = <200>;
+            quick-tap-ms = <0>;
+            // Q, T, Y enter Num immediately; other first keys resolve to ng SPACE.
+            hold-trigger-key-positions = <0 4 5>;
+            bindings = <&base_mo>, <&ng>;
+        };
+
+        ng_lt_250: naginata_layer_tap_250 {
+            display-name = "Naginata LT 250ms";
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "hold-preferred";
+            tapping-term-ms = <250>;
+            quick-tap-ms = <0>;
+            // Q, T, Y enter Num immediately; other first keys resolve to ng SPACE.
+            hold-trigger-key-positions = <0 4 5>;
+            bindings = <&base_mo>, <&ng>;
+        };
+
+        ng_lt_300: naginata_layer_tap_300 {
+            display-name = "Naginata LT 300ms";
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "hold-preferred";
+            tapping-term-ms = <300>;
+            quick-tap-ms = <0>;
+            // Q, T, Y enter Num immediately; other first keys resolve to ng SPACE.
+            hold-trigger-key-positions = <0 4 5>;
+            bindings = <&base_mo>, <&ng>;
+        };
+
+        ng_lt_350: naginata_layer_tap_350 {
+            display-name = "Naginata LT 350ms";
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "hold-preferred";
+            tapping-term-ms = <350>;
             quick-tap-ms = <0>;
             // Q, T, Y enter Num immediately; other first keys resolve to ng SPACE.
             hold-trigger-key-positions = <0 4 5>;

@@ -187,7 +187,7 @@
         ng_lt: naginata_layer_tap {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
-            flavor = "balanced";
+            flavor = "tap-preferred";
             tapping-term-ms = <300>;
             quick-tap-ms = <0>;
             bindings = <&base_mo>, <&ng>;

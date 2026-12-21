@@ -76,6 +76,18 @@
                             &mouse_runtime_input_processor
                             &zip_mouse_gesture
                             &scroll_runtime_input_processor>;
+
+        // Replace (not append to) the default processor chain on Browser
+        // Gesture. Keep the same orientation and runtime settings, but never
+        // send the same movement to both gesture recognizers.
+        browser_gestures {
+            layers = <8>;
+            input-processors = <&deadzone_processor
+                                &zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
+                                &mouse_runtime_input_processor
+                                &zip_browser_gesture
+                                &scroll_runtime_input_processor>;
+        };
     };
 };
 

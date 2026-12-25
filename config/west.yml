@@ -23,7 +23,7 @@ manifest:
     # Naginata Japanese input behavior
     - name: zmk-naginata
       remote: tktz
-      revision: 5e6acea087e1562f115e62dbe3a51337af2c6ec4 # iOS test: F6 hiragana, F7 katakana; non-iOS conversion unchanged
+      revision: fb3cf6ed36ecb009487ccd42f5d9f6a97b2ef2d6 # iOS/iPadOS: Ctrl+K katakana; hiragana no-op
     # Trackball gesture
     - name: zmk-mouse-gesture
       remote: kot149

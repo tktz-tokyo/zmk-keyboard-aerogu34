@@ -23,7 +23,7 @@ manifest:
     # Naginata Japanese input behavior
     - name: zmk-naginata
       remote: tktz
-      revision: c4d664975edf9c4d6cf6f4ba7c892896d8334246 # iOS punctuation without automatic Enter
+      revision: a265afd49a2899bec6b8b89cd206b27652104df9 # iOS punctuation plus Ctrl+J/K kana conversion test
     # Trackball gesture
     - name: zmk-mouse-gesture
       remote: kot149
